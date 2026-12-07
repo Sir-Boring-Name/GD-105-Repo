@@ -90,6 +90,11 @@ void draw(){
   //for (int index = 0; index < paint.length; index++){
   //  paint[index].update();
   //}
+  if (keyPressed == true){ //PLEASE USE THIS SO IT DOESN'T TAKE 30 THOUSAND SCREENSHOTS
+    if (key == 'p'){
+      saveFrame("frames/output_####.png");
+    } 
+  }
 }
 
 void keyPressed(KeyEvent event){
